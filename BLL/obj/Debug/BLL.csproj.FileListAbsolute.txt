@@ -1,0 +1,14 @@
+D:\Music_Library_API\BLL\bin\Debug\BLL.dll
+D:\Music_Library_API\BLL\bin\Debug\BLL.pdb
+D:\Music_Library_API\BLL\bin\Debug\DAL.dll
+D:\Music_Library_API\BLL\bin\Debug\DAL.pdb
+D:\Music_Library_API\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+D:\Music_Library_API\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+D:\Music_Library_API\BLL\obj\Debug\BLL.csproj.Up2Date
+D:\Music_Library_API\BLL\obj\Debug\BLL.dll
+D:\Music_Library_API\BLL\obj\Debug\BLL.pdb
+D:\Music_Library_API\BLL\bin\Debug\EntityFramework.dll
+D:\Music_Library_API\BLL\bin\Debug\DAL.dll.config
+D:\Music_Library_API\BLL\bin\Debug\EntityFramework.xml
+D:\Music_Library_API\BLL\bin\Debug\AutoMapper.dll
+D:\Music_Library_API\BLL\bin\Debug\AutoMapper.xml

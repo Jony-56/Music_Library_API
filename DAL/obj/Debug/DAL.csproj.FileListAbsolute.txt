@@ -1,0 +1,15 @@
+D:\Music_Library_API\DAL\bin\Debug\DAL.dll
+D:\Music_Library_API\DAL\bin\Debug\DAL.pdb
+D:\Music_Library_API\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\Music_Library_API\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\Music_Library_API\DAL\obj\Debug\DAL.dll
+D:\Music_Library_API\DAL\obj\Debug\DAL.pdb
+D:\Music_Library_API\DAL\bin\Debug\DAL.dll.config
+D:\Music_Library_API\DAL\bin\Debug\EntityFramework.dll
+D:\Music_Library_API\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\Music_Library_API\DAL\bin\Debug\EntityFramework.xml
+D:\Music_Library_API\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\Music_Library_API\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\Music_Library_API\DAL\obj\Debug\DAL.Migrations.AllTablesAdd.resources
+D:\Music_Library_API\DAL\obj\Debug\DAL.csproj.GenerateResource.cache
+D:\Music_Library_API\DAL\obj\Debug\DAL.Migrations.InsertData.resources
